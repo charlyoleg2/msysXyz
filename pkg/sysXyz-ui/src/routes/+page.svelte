@@ -6,7 +6,7 @@
 
 <h2>Docs of Feli</h2>
 <ol>
-	<li><a href={asset('/docs/apidoc/')} rel="external">Systemix API</a></li>
-	<li><a href={resolve('/docs/concepts/')}>Systemix concepts</a></li>
-	<li><a href={resolve('/docs/readme/')}>readme</a></li>
+	<li><a href={asset('docs/apidoc/index.html')} rel="external">Systemix API</a></li>
+	<li><a href={resolve('/docs/concepts')}>Systemix concepts</a></li>
+	<li><a href={resolve('/docs/readme')}>readme</a></li>
 </ol>

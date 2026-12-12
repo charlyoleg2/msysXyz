@@ -29,7 +29,7 @@
 		"test": "npm run test:unit -- --run",
 		"ci": "run-s prepare build lint check test",
 		"github-pages-fix": "touch build/.nojekyll",
-		"clean": "rimraf .svelte-kit build node_modules static/pgdsvg"
+		"clean": "rimraf .svelte-kit build node_modules static/pgdsvg static/docs"
 	},
 	"devDependencies": {
 		"@eslint/compat": "^2.1.1",
@@ -52,5 +52,9 @@
 		"typescript-eslint": "^8.75.0",
 		"vite": "^8.4.2",
 		"vitest": "^5.1.2"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
 	}
 }
